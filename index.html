@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5ed" />
+    <link rel="icon" href="data:," />
+    <title>Teras House | Architectural Sandbox</title>
+  </head>
+  <body>
+    <div class="studio">
+      <header class="masthead">
+        <h1>Teras House</h1>
+        <p>Architectural sandbox</p>
+      </header>
+      <main id="viewport" class="viewport" data-lighting="dusk" aria-label="Property viewer" aria-busy="true">
+        <div id="scene" class="scene" tabindex="0" role="region" aria-label="Interactive 3D property" aria-describedby="controls-description scene-description">
+          <span id="scene-description" class="sr-only">A tropical house with a standing-seam roof, warm interiors, a pool terrace and palms on a floating garden island.</span>
+        </div>
+        <p id="scene-status" class="scene-status" role="status">Preparing the property…</p>
+        <noscript><p class="scene-status">Enable JavaScript to view the 3D property.</p></noscript>
+      </main>
+      <footer class="footer">
+        <p class="instructions"><span class="desktop-hint">Drag to pan <span aria-hidden="true">·</span> Scroll to zoom</span><span class="touch-hint">Drag to pan <span aria-hidden="true">·</span> Pinch to zoom</span></p>
+        <p id="controls-description" class="sr-only">Use the arrow keys to pan, plus and minus to zoom, Home to reset, and R to toggle the roof.</p>
+        <nav class="tools" aria-label="View controls">
+          <div class="lighting-controls" role="group" aria-label="Lighting">
+            <button type="button" id="day" aria-pressed="false" disabled>Day</button>
+            <button type="button" id="dusk" aria-pressed="true" disabled>Dusk</button>
+          </div>
+          <div class="camera-controls">
+            <button type="button" id="cutaway" aria-pressed="false" disabled>Cutaway</button>
+            <div class="zoom-controls" role="group" aria-label="Zoom">
+              <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
+              <button type="button" id="zoom-in" aria-label="Zoom in" disabled>+</button>
+            </div>
+            <button type="button" id="reset" disabled>Reset view</button>
+          </div>
+        </nav>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
